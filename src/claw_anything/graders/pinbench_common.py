@@ -30,6 +30,7 @@ class PinbenchAdaptedGrader(AbstractGrader):
         task: TaskDefinition,
         audit_data: dict[str, dict] | None = None,
         judge: Any | None = None,
+        media_events: list[Any] | None = None,
     ) -> DimensionScores:
         scores = DimensionScores()
 
